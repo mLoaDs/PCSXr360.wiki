@@ -19,7 +19,7 @@ covers:
 -------
 - The PS1 game covers (.bin.jpg) go into the roms folder. 
 
-  example: ( HDD1\emulator\PCSXR360\covers\TombRaider.bin.jpg ) !! With the .png fix you can use covers in .png format !!
+  example: ( HDD1\emulator\PCSXR360\covers\TombRaider.bin.jpg ) !With the .png fix you can use covers in .png format!
 
 gameguides:
 ----------- 
