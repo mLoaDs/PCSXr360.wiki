@@ -11,7 +11,7 @@ emulator:
 
 roms:
 -----
-- The PS1 games (.bin) go into the roms folder.
+- The PS1 games (iso, bin/cue, img format) go into the roms folder.
 
   example: ( HDD1\emulator\PCSXR360\roms\TombRaider.bin )
 
